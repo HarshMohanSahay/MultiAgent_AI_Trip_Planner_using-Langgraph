@@ -1,0 +1,17 @@
+# Environment variables and API keys
+.env
+.env.*
+
+# Python virtual environments
+venv/
+env/
+langgraph_env/
+langgraph_env3/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
